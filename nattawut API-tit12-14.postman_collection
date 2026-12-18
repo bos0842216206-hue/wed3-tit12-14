@@ -1,0 +1,161 @@
+{
+  "info": {
+    "_postman_id": "361522e0-15df-4c0a-bfdb-b8302d08df43",
+    "name": "Student API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60052937",
+    "_collection_link": "https://go.postman.co/collection/60052937-361522e0-15df-4c0a-bfdb-b8302d08df43?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "students",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"สะสม สมสิ้น\",\r\n    \"email\": \"mon@gmail.com\",\r\n    \"gender\": \"หญิง\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "127.0.0.1:8000/api/students",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "students/{id}",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\":\"สะสม สมสิ้น\",\r\n    \"email\":\"mon@gmail.com\",\r\n    \"gender\":\"หญิง\"\r\n}"
+        },
+        "url": {
+          "raw": "127.0.0.1:8000/api/students/",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "students",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\":\"สะสม สมสิ้น\",\r\n    \"email\":\"mon@gmail.com\",\r\n    \"gender\":\"หญิง\"\r\n}"
+        },
+        "url": {
+          "raw": "127.0.0.1:8000/api/students/999",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "students",
+            "999"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "students/{students}",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\":\"สมชาย วรการ\",\r\n    \"email\":\"เรือ@gmail.com\",\r\n    \"gender\":\"ชาย\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "127.0.0.1:8000/api/students/3",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "students",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "students",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"สะสม สมสิ้น\",\r\n    \"email\": \"mon@gmail.com\",\r\n    \"gender\": \"หญิง\"\r\n}"
+        },
+        "url": {
+          "raw": "127.0.0.1:8000/api/students/5",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "students",
+            "5"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
